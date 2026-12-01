@@ -15,6 +15,8 @@ from a telecom roaming analytics platform to a consumer EdTech app with payments
 - **API Flow Runner:** replays 7 student journeys against the backend after every staging deploy,
   validates each response against a schema and flags contract drift. Runs from GitHub Actions with a web UI.
 - **Mobile E2E suite:** Appium + WebdriverIO for a Flutter Android app.
+- **Web admin panel automation:** Playwright + TypeScript E2E suite for the admin CMS, covering content management,
+  MCQ authoring, live exams and subscription packages, with saved authentication state.
 - **QA Desk:** a test-management and bug-triage web app (React, TypeScript, 600+ unit tests).
 
 ### Public projects
